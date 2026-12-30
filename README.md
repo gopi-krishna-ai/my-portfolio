@@ -1,19 +1,20 @@
 # Portfolio — Gopi Krishna N
 
-Personal portfolio site. React + Vite + Tailwind, deployed to Azure App Service.
+Personal portfolio for **Gopi Krishna N** (AI/ML Engineer & Python Full Stack Developer), built with React, Vite, and Tailwind CSS in a warm editorial light theme and deployed on Vercel (`https://my-portfolio-indol-seven-87.vercel.app/`).
 
-Showcases 20 applied machine learning, computer vision, NLP and full stack projects,
-each with results measured on held-out data. Source for all of them:
-**[gopi-krishna-ai/internship-projects](https://github.com/gopi-krishna-ai/internship-projects)**
+## Highlights
+
+- **Featured Case Studies**: ContractGuard (grounded legal RAG), SentioNet (Sentiment140 + audio sentiment), and AgriMitra AI (multilingual crop & fertilizer Random Forest + marketplace).
+- **Standalone Systems**: Multi-provider LLM Chat Harness (`chatbot`), Pure Picks / Namma Dairy (`namma-dairy`), and Resume Screening System (`ResumeScreeningProject`).
+- **Section A Catalog**: Complete 22-project directory with verified GitHub Pages live demo URLs and `section-a-projects` source folders.
+- **Engineering Field Notes & Background**: Measured bug/data-leak breakdowns, Pantech Solutions & Parvam internships, R R Institute of Technology B.Tech ECE, HackerRank certificate, and downloadable 1-page PDF resume.
 
 ## Local development
 
 ```bash
 npm install
 npm run dev
-```
-
-```bash
+npm run lint
 npm run build
 ```
 
@@ -21,9 +22,9 @@ npm run build
 
 | Path | What it holds |
 |---|---|
-| `src/App.jsx` | The whole page — nav, hero, about, projects, skills, contact |
-| `src/data/projects.js` | Project list, metrics, skills and stats. **Edit this to add a project** — no component changes needed |
-| `src/index.css` | Tailwind entry, plus the dark background and reduced-motion handling |
-
-Every metric in `projects.js` matches the corresponding `model/metrics.json` in the
-projects repository. If you update a model, update the number here too.
+| `src/App.jsx` | Masthead, hero with portrait, about, experience, skills, contact & footer |
+| `src/components/SpotlightShowcase.jsx` | Interactive spotlight spreads for ContractGuard, SentioNet & AgriMitra AI |
+| `src/components/ProjectArchive.jsx` | Standalone repos + searchable/filterable 22-project Section A catalog |
+| `src/components/FieldNotes.jsx` | Engineering post-mortems and dataset checks |
+| `src/data/projects.js` | Verified metrics, URLs, experience, education, and skills |
+| `public/Gopi_Krishna_N_Resume.pdf` | One-page printable PDF resume |

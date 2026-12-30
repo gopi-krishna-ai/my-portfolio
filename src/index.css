@@ -2,31 +2,53 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Painted on html/body so the dark background is there before React mounts --
-   otherwise the page flashes white on load. */
 html {
-  background-color: #020617;
+  background-color: #FAF9F6;
+  color: #181715;
   scroll-behavior: smooth;
 }
 
 body {
-  background-color: #020617;
+  background-color: #FAF9F6;
+  color: #181715;
   margin: 0;
 }
 
-/* Respect a reader's reduced-motion setting: the reveal animations are
-   decoration, and should never be the reason someone cannot use the page. */
+/* Subtle archival editorial graph grid for visual craft */
+.bg-paper-grid {
+  background-image:
+    linear-gradient(to right, rgba(24, 23, 21, 0.032) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(24, 23, 21, 0.032) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
   }
 }
 
-::selection { background: rgba(34, 211, 238, 0.3); }
+::selection {
+  background: rgba(180, 83, 9, 0.16);
+  color: #181715;
+}
 
-::-webkit-scrollbar { width: 10px; }
-::-webkit-scrollbar-track { background: #020617; }
-::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 5px; }
-::-webkit-scrollbar-thumb:hover { background: #334155; }
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF9F6;
+}
+::-webkit-scrollbar-thumb {
+  background: #D6D0C4;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A8A29E;
+}
