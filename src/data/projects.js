@@ -59,10 +59,10 @@ export const FEATURED_SPOTLIGHTS = [
       "Stripe",
       "Docker",
     ],
-    liveUrl: null,
-    repoUrl: null,
+    liveUrl: "https://gopi-krishna-ai.github.io/ContractGuard/",
+    repoUrl: "https://github.com/gopi-krishna-ai/ContractGuard",
     sectionUrl: null,
-    statusNote: "Private codebase locally · GitHub & live deploy pending sync",
+    statusNote: null,
   },
   {
     id: "sentionet",

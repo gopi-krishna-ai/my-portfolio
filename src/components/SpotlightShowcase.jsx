@@ -373,7 +373,7 @@ export default function SpotlightShowcase() {
                     className="inline-flex items-center gap-1.5 rounded-lg border border-rule bg-white px-3.5 py-2 text-xs font-semibold text-ink-muted transition-colors hover:border-ink hover:text-ink"
                   >
                     <GitBranch className="h-3.5 w-3.5" />
-                    Standalone Repo
+                    {item.sectionUrl ? "Standalone Repo" : "GitHub Repo"}
                   </a>
                 )}
               </div>
